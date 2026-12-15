@@ -1,0 +1,19 @@
+[project]
+name = "production-process-bpmo"
+version = "0.1.0"
+description = "Учебная система мониторинга кредитной модели"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "catboost==1.2.10",
+    "evidently==0.7.23",
+    "ipykernel==7.4.0",
+    "matplotlib==3.11.2",
+    "numpy==2.4.6",
+    "pandas==2.3.3",
+    "prometheus-client==0.26.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.17.1",
+]
+
+[tool.poetry]
+package-mode = false

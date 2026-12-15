@@ -1,0 +1,15 @@
+# Локальная ссылка на исходный текст задания
+/ДЗ-4.txt
+
+# Виртуальное окружение Python
+/.venv/
+
+# Локальная история измерений Prometheus
+/prometheus_data/
+
+# Служебные файлы Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Служебные файлы macOS
+.DS_Store
